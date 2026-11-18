@@ -179,6 +179,27 @@ class TechnicalRegressionTests(unittest.TestCase):
             sitemap,
         )
 
+    def test_sitemap_contains_singapore_climate_articles(self):
+        sitemap = self.client.get('/sitemap.xml').get_data(as_text=True)
+        self.assertIn(
+            f'<loc>{site.SITE_URL}/blog/singapore-climate-weather/</loc>',
+            sitemap,
+        )
+        self.assertIn(
+            f'<loc>{site.SITE_URL}/ru/blog/klimat-singapura-pogoda/</loc>',
+            sitemap,
+        )
+
+    def test_narrow_non_visa_articles_keep_relevant_source_panels(self):
+        climate = self.client.get('/blog/singapore-climate-weather/').get_data(as_text=True)
+        self.assertIn('Climate, Warnings And Air Quality', climate)
+        self.assertNotIn('Singapore MOM: Overseas Networks', climate)
+        self.assertNotIn('stay length', climate)
+
+        safety = self.client.get('/blog/is-vietnam-safe-to-live/').get_data(as_text=True)
+        self.assertIn('What To Recheck Before Moving', safety)
+        self.assertNotIn('Vietnam Immigration: eVisa Portal', safety)
+
     def test_no_phantom_country_in_either_table_of_contents(self):
         for path in ('/cheapest-countries-in-asia/', '/ru/cheapest-countries-in-asia/'):
             body = self.client.get(path).get_data(as_text=True)

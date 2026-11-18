@@ -9014,6 +9014,7 @@ def article_schema(
 
 
 POST_TRANSLATION_SLUGS = {
+    "singapore-climate-weather": "klimat-singapura-pogoda",
     "is-vietnam-safe-to-live": "bezopasno-li-zhit-vo-vetname",
     "learn-chinese-online": "uchit-kitayskiy-onlayn",
     "send-money-us-to-india": "perevod-deneg-iz-ssha-v-indiyu",
@@ -11894,6 +11895,40 @@ def article_source_panel_for_post(row: sqlite3.Row | dict, *, lang: str) -> dict
             "eyebrow": "Первоисточники",
             "title": "Климат и прогноз: источники для проверки",
             "intro": "Источники просмотрены 20 октября 2026 года. Климатические данные помогают выбрать сезон; прогноз и предупреждения нужно проверять заново перед поездкой.",
+            "sources": picked,
+            "checks": [],
+        }
+
+    if slug in {"singapore-climate-weather", "klimat-singapura-pogoda"}:
+        if lang == "ru":
+            return {
+                "eyebrow": "Первоисточники",
+                "title": "Климат, предупреждения и качество воздуха",
+                "intro": "Климатические значения — долгосрочные средние. Перед поездкой и занятиями на улице проверьте актуальные данные о дожде, молниях, ультрафиолете, подтоплениях и воздухе.",
+                "sources": picked,
+                "checks": [],
+            }
+        return {
+            "eyebrow": "Official Sources",
+            "title": "Climate, Warnings And Air Quality",
+            "intro": "Climate figures are long-term averages. Check current rain, lightning, UV, flood and air-quality information before travel or outdoor activity.",
+            "sources": picked,
+            "checks": [],
+        }
+
+    if slug in {"is-vietnam-safe-to-live", "bezopasno-li-zhit-vo-vetname"}:
+        if lang == "ru":
+            return {
+                "eyebrow": "Официальные источники",
+                "title": "Что перепроверить перед переездом",
+                "intro": "Сверьте актуальные рекомендации для своего гражданства, местные предупреждения, медицинские требования и условия страховки. Визовые источники в этот блок намеренно не добавляются.",
+                "sources": picked,
+                "checks": [],
+            }
+        return {
+            "eyebrow": "Official Sources",
+            "title": "What To Recheck Before Moving",
+            "intro": "Recheck the advice issued for your citizenship, local warnings, health guidance and insurance terms. Visa sources are intentionally excluded from this safety article.",
             "sources": picked,
             "checks": [],
         }
