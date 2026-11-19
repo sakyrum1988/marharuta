@@ -9014,6 +9014,7 @@ def article_schema(
 
 
 POST_TRANSLATION_SLUGS = {
+    "living-in-batam-indonesia": "zhizn-na-batame-indoneziya",
     "singapore-climate-weather": "klimat-singapura-pogoda",
     "is-vietnam-safe-to-live": "bezopasno-li-zhit-vo-vetname",
     "learn-chinese-online": "uchit-kitayskiy-onlayn",
@@ -11872,6 +11873,23 @@ def article_source_panel_for_post(row: sqlite3.Row | dict, *, lang: str) -> dict
 
     for item in extract_official_sources(row["content"] if "content" in row.keys() else "", limit=10):
         add(item["title"], item["url"], "Official source referenced in the article.", "Официальный источник, указанный в статье.")
+
+    if slug in {"living-in-batam-indonesia", "zhizn-na-batame-indoneziya"}:
+        if lang == "ru":
+            return {
+                "eyebrow": "Официальные источники",
+                "title": "Иммиграция, паромы и местные сервисы",
+                "intro": "Перед переездом проверьте подходящий иммиграционный маршрут, актуальное расписание паромов и условия конкретного района. В статье приведён алгоритм выбора; правила и расписания публикуют соответствующие ведомства и операторы.",
+                "sources": picked,
+                "checks": [],
+            }
+        return {
+            "eyebrow": "Official Sources",
+            "title": "Immigration, Ferries And Local Services",
+            "intro": "Before moving, verify the correct immigration route, current ferry schedules and the conditions in your chosen area. The article provides the decision process; authorities and operators publish the rules and timetables.",
+            "sources": picked,
+            "checks": [],
+        }
 
     if slug in {"traditional-kyoto-culture-guide", "traditsionnyy-kioto-kultura"}:
         if lang == "ru":

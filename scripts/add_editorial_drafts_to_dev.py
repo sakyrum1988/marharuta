@@ -19,6 +19,8 @@ REVIEWS = ROOT / "docs" / "content-reviews"
 DATABASE = ROOT / "content.db"
 
 SOURCES = (
+    "living-in-batam-indonesia-en.json",
+    "zhizn-na-batame-indoneziya-ru.json",
     "singapore-climate-weather-en.json",
     "klimat-singapura-pogoda-ru.json",
     "is-vietnam-safe-to-live-en.json",

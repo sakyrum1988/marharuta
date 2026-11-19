@@ -190,7 +190,22 @@ class TechnicalRegressionTests(unittest.TestCase):
             sitemap,
         )
 
+    def test_sitemap_contains_batam_living_articles(self):
+        sitemap = self.client.get('/sitemap.xml').get_data(as_text=True)
+        self.assertIn(
+            f'<loc>{site.SITE_URL}/blog/living-in-batam-indonesia/</loc>',
+            sitemap,
+        )
+        self.assertIn(
+            f'<loc>{site.SITE_URL}/ru/blog/zhizn-na-batame-indoneziya/</loc>',
+            sitemap,
+        )
+
     def test_narrow_non_visa_articles_keep_relevant_source_panels(self):
+        batam = self.client.get('/blog/living-in-batam-indonesia/').get_data(as_text=True)
+        self.assertIn('Immigration, Ferries And Local Services', batam)
+        self.assertNotIn('What To Verify Before You Decide', batam)
+
         climate = self.client.get('/blog/singapore-climate-weather/').get_data(as_text=True)
         self.assertIn('Climate, Warnings And Air Quality', climate)
         self.assertNotIn('Singapore MOM: Overseas Networks', climate)
