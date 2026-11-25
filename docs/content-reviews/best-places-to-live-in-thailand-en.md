@@ -5,7 +5,7 @@
 - Reader question: Which Thai city or island is the most workable long-term base for an expat?
 - Audience: English-speaking prospective expats of unspecified citizenship; remote workers, professionals, families, couples and retirees are separated by scenario.
 - Search region and language: Google US, English.
-- Research date: 2026-11-10.
+- Research date: 2026-11-25.
 - Editorial angle: a decision framework for ordinary weekly life, not a universal ranking. The article compares transport, healthcare access, air quality, community, climate and reversibility.
 - Author experience boundary: no personal Thailand experience is attributed to Margarita Yarovenko. Recommendations are editorial conclusions based on the cited research.
 
@@ -13,11 +13,10 @@
 
 | Page | Useful coverage | Gap addressed here |
 | --- | --- | --- |
-| International Living, “The 5 Best Places to Live in Thailand—and Two to Avoid” | Bangkok, Chiang Mai, Eastern Seaboard, Samui and Andaman Coast; strong first-person destination texture | Monthly estimates are not transparently modelled; the “best/avoid” framing is replaced by scenario fit and a reversible test |
 | International Living, “How to Choose the Right Place to Live in Thailand” | Separates retirees, digital nomads, snowbirds and low-density/off-grid preferences; includes additional destinations | Strong first-person context but many broad cost, safety and service claims are not tied to primary evidence. The refresh adds a same-criteria household/length-of-stay matrix without copying the author’s experience or unverified prices. |
-| Emigrated.org, “Best places to live in Thailand for expats” | Concise city comparison, exact-address checks and difficult-season planning | Closest structural overlap; our article retains a wider five-base comparison, explicitly separates city choice from neighbourhood choice and connects the decision to a reversible two-base test. |
-| Thailand Starter Kit, “Best Places to Live in Thailand: An Expat’s Honest Guide” | Six-city comparison, neighbourhoods, costs and downsides | Large volume of estimates; our article avoids duplicating unverified budgets and focuses on recurring routes and difficult seasons |
-| Phuket Guide, “Best Cities in Thailand for Expats” | Quick persona-to-city summary and FAQ | Broad budget and investment claims are outside our intent; our version emphasises daily friction and avoids property advice |
+| The Blond Travels, “The best places to live in Thailand” | Long-term personal context, city-versus-countryside decision and destination trade-offs | Personal experience is useful but cannot be transferred to our author. Our article uses one comparable matrix and avoids unsupported first-person claims. |
+| Solutions Thailand, “Best Places to Live in Thailand for Expats: How to Choose, Honestly” | Strong direct answer, city trade-offs and a pre-commitment test | Closest practical overlap. Our version adds a consistent city-and-neighbourhood framework, a five-base matrix and explicit checks for recurring routes. |
+| APRIL International, “Best places to live in Thailand for expats” | Simple overview of Bangkok, Chiang Mai, Hua Hin, Samui and Phuket | Mostly descriptive and sales-led; our article adds rejection criteria, seasonal risks, transport friction and a reversible two-stage test. |
 
 Existing-site overlap checked against the Thailand relocation page, city-comparison pages and `cost-of-living-in-thailand`. The second International Living URL has the same search intent as this existing article, so the current URL is refreshed instead of creating a cannibalising duplicate. Detailed cost planning stays in the existing cost article; visa rules stay in the country guide.
 
@@ -39,7 +38,7 @@ Excluded despite visibility in the competitor report: retirement-only phrases an
 
 Second exact competitor URL report: `https://internationalliving.com/how-to-choose-the-right-place-to-live-in-thailand/`
 
-Source: Serpstat, Google US (`g_us`), exact URL report, retrieved 2026-11-10.
+Source: Serpstat, Google US (`g_us`), exact URL report, retrieved 2026-11-25. The report contained 29 phrases; only phrases used naturally in the article are retained below.
 
 | Phrase | Volume | Difficulty | Competitor position | Use in refreshed article |
 | --- | ---: | ---: | ---: | --- |
@@ -55,12 +54,12 @@ Excluded from the second report: `best place to live thailand`, `thailand best p
 
 | Claim | Source | Checked | Applicability / limitation |
 | --- | --- | --- | --- |
-| Northern Thailand has a clear seasonal PM2.5 cycle; Chiang Mai's historical peak is in March and coincides with fire activity | GISTDA/NASA Thailand Rapid Science Synthesis Report | 2026-11-10 | Historical monitoring and research synthesis; current daily conditions still require live monitoring |
-| Current official regional air-quality readings are available through Air4Thai | Thailand Pollution Control Department, Air4Thai | 2026-11-10 | Live monitoring, not a forecast or guarantee for a future stay |
-| Hua Hin is accessible by train, bus and car | Tourism Authority of Thailand, Hua Hin destination page | 2026-11-10 | Transport modes, not a guarantee of frequency or journey time |
-| Samui is a developed island with multiple communities; TAT explicitly warns about motorbike accidents | Tourism Authority of Thailand, Ko Samui destination page | 2026-11-10 | Tourism guidance; does not quantify expat population or accident rate |
-| Bangkok, Chiang Mai and Phuket have AOT-operated international airports | Airports of Thailand | 2026-11-10 | AOT network confirmation; Samui airport is separately operated and is described only as a commercial airport |
-| Private Bangkok Hospital network locations exist in Bangkok, Chiang Mai, Phuket, Hua Hin and Samui | Bangkok Hospital network directory | 2026-11-10 | Confirms network presence, not suitability for every specialty or insurance plan |
+| Northern Thailand has a clear seasonal PM2.5 cycle; Chiang Mai's historical peak is in March and coincides with fire activity | GISTDA/NASA Thailand Rapid Science Synthesis Report | 2026-11-25 | Historical monitoring and research synthesis; current daily conditions still require live monitoring |
+| Current official regional air-quality readings are available through Air4Thai | Thailand Pollution Control Department, Air4Thai | 2026-11-25 | Live monitoring, not a forecast or guarantee for a future stay |
+| Hua Hin is accessible by train, bus and car | Tourism Authority of Thailand, Hua Hin destination page | 2026-11-25 | Transport modes, not a guarantee of frequency or journey time |
+| Samui is a developed island with multiple communities; TAT explicitly warns about motorbike accidents | Tourism Authority of Thailand, Ko Samui destination page | 2026-11-25 | Tourism guidance; does not quantify expat population or accident rate |
+| Bangkok, Chiang Mai and Phuket have AOT-operated international airports | Airports of Thailand | 2026-11-25 | AOT network confirmation; Samui airport is separately operated and is described only as a commercial airport |
+| Private Bangkok Hospital network locations exist in Bangkok, Chiang Mai, Phuket, Hua Hin and Samui | Bangkok Hospital network directory | 2026-11-25 | Confirms network presence, not suitability for every specialty or insurance plan |
 
 ## Verification
 
