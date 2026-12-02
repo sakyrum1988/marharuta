@@ -40,6 +40,7 @@
   {% set request_hostname = request.host.split(':')[0] | lower %}
   {% if request_hostname == "www.marharuta.online" and request.path == "/" %}
   <meta name="yandex-verification" content="cde5edb8c5785221">
+  <meta name="msvalidate.01" content="303833C34212D6B63BDCEC2A85E244B3">
   {% endif %}
   {% if ga4_measurement_id and request_hostname in ['marharuta.online', 'www.marharuta.online'] %}
   <!-- Google tag (gtag.js): production hosts only, so local previews do not pollute GA4. -->
