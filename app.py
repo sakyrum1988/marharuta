@@ -44,6 +44,9 @@ _CACHE_SKIP_PREFIXES = ("/admin", "/api", "/auth", "/ping", "/db-check",
 
 
 def _cache_eligible(path: str) -> bool:
+    # The canonical homepage contains host-specific ownership verification.
+    if path == "/" and request.host.split(":", 1)[0].lower() != "www.marharuta.online":
+        return False
     if any(path.startswith(p) for p in _CACHE_SKIP_PREFIXES):
         return False
     return True

@@ -38,6 +38,9 @@
   <link rel="stylesheet" href="{{ versioned_static('css/editorial.css') }}">
   {% set ga4_measurement_id = config.get('GA4_MEASUREMENT_ID') %}
   {% set request_hostname = request.host.split(':')[0] | lower %}
+  {% if request_hostname == "www.marharuta.online" and request.path == "/" %}
+  <meta name="yandex-verification" content="cde5edb8c5785221">
+  {% endif %}
   {% if ga4_measurement_id and request_hostname in ['marharuta.online', 'www.marharuta.online'] %}
   <!-- Google tag (gtag.js): production hosts only, so local previews do not pollute GA4. -->
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ ga4_measurement_id | urlencode }}"></script>
