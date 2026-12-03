@@ -9038,6 +9038,7 @@ POST_TRANSLATION_SLUGS = {
     "best-places-to-retire-in-the-world": "luchshie-strany-dlya-pensionerov",
     "cost-of-living-in-thailand": "stoimost-zhizni-v-tailande",
     "cheapest-places-to-live-abroad": "samye-deshevye-strany-dlya-zhizni",
+    "cheapest-cities-to-live-in-the-world": "samye-deshevye-goroda-dlya-zhizni-v-mire",
     "best-countries-in-asia-for-expats-2026": "luchshie-strany-azii-dlya-ekspatov-2026",
     "best-asian-countries-with-easy-visas-2026": "prostye-vizy-v-azii-dlya-ekspatov-2026",
     "malaysia-digital-nomad-guide-2026": "malaysia-dlya-digital-nomads-2026",
@@ -12028,13 +12029,24 @@ def article_source_panel_for_post(row: sqlite3.Row | dict, *, lang: str) -> dict
         add("UAE Government: Residence Visa For Working Outside The UAE", "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-outside-the-uae", "Official UAE government page for the virtual work residence route.", "Официальная страница ОАЭ по визе проживания для работающих удалённо.")
         add("UAE ICP Smart Services", "https://icp.gov.ae/en/", "Federal authority portal for UAE identity, citizenship and visa services.", "Федеральный портал по документам, гражданству и визовым сервисам ОАЭ.")
 
-    if slug == "cheapest-cities-to-live-in-the-world" and lang == "en":
+    if slug in {
+        "cheapest-cities-to-live-in-the-world",
+        "samye-deshevye-goroda-dlya-zhizni-v-mire",
+    }:
         official_urls = {
             "https://indianvisaonline.gov.in/evisa/",
             "https://evisa.imigrasi.go.id/",
             "https://evisa.gov.vn/",
         }
         official_sources = [item for item in picked if item["url"] in official_urls]
+        if lang == "ru":
+            return {
+                "eyebrow": "Официальные иммиграционные источники",
+                "title": "Проверьте право на пребывание до сравнения цен",
+                "intro": "Ценовые исследования отдельно обозначены в статье. Эти государственные порталы нужны для проверки цели визы, условий пребывания и разрешённой деятельности до оплаты переезда.",
+                "sources": official_sources,
+                "checks": ["цель визы", "срок пребывания", "разрешённая деятельность", "продление", "гражданство"],
+            }
         return {
             "eyebrow": "Official Immigration Sources",
             "title": "Verify The Right To Stay Before Comparing Costs",
