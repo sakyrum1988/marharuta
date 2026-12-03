@@ -12028,6 +12028,21 @@ def article_source_panel_for_post(row: sqlite3.Row | dict, *, lang: str) -> dict
         add("UAE Government: Residence Visa For Working Outside The UAE", "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-outside-the-uae", "Official UAE government page for the virtual work residence route.", "Официальная страница ОАЭ по визе проживания для работающих удалённо.")
         add("UAE ICP Smart Services", "https://icp.gov.ae/en/", "Federal authority portal for UAE identity, citizenship and visa services.", "Федеральный портал по документам, гражданству и визовым сервисам ОАЭ.")
 
+    if slug == "cheapest-cities-to-live-in-the-world" and lang == "en":
+        official_urls = {
+            "https://indianvisaonline.gov.in/evisa/",
+            "https://evisa.imigrasi.go.id/",
+            "https://evisa.gov.vn/",
+        }
+        official_sources = [item for item in picked if item["url"] in official_urls]
+        return {
+            "eyebrow": "Official Immigration Sources",
+            "title": "Verify The Right To Stay Before Comparing Costs",
+            "intro": "The cost datasets are identified separately in the article. These government portals are the primary sources for checking visa purpose, stay conditions and permitted activity before paying for a move.",
+            "sources": official_sources,
+            "checks": ["visa purpose", "stay length", "permitted activity", "extensions", "passport eligibility"],
+        }
+
     if not picked:
         return None
     if lang == "ru":
