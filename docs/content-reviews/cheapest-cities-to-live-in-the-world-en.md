@@ -80,8 +80,9 @@ The article body contains every phrase in the table above at least once, case-in
 | Responsive render | Passed | Visually checked at desktop, tablet and mobile breakpoints; mobile hero, navigation and source panel remain readable; comparison table stays within its container |
 | Repository-wide technical audit | Unrelated existing failures | 306 sitemap pages; two existing 301 link targets for `/countries/move-to-japan/` and its RU version; the new article is not implicated |
 | Repository-wide content-quality audit | Unrelated existing failures | Existing thin pages and missing panels; the new article is not listed |
-| Public deployment | Pending | Verify the public URL and sitemap after push |
+| Public deployment | Passed | Public URL returns HTTP 200; one H1, correct canonical, all 14 phrases, and URL present in the public sitemap; verified 2026-12-03 |
+| Public source panel | Passed | Government portals only; AffordWhere and Oxford Economics remain in the clearly separated research-source list and are not labelled official |
 
 ## Initial status
 
-**Ready to deploy.** The new article is locally published, indexable, present in the generated sitemap and has passed article-level, editorial, regression, SEO and responsive checks. Public deployment and post-deploy verification remain pending until the Git push completes.
+**Published and verified.** The article is live, indexable, present in the public sitemap and has passed article-level, editorial, regression, SEO, responsive and post-deploy checks. Google indexing, rankings, impressions and clicks are not yet verified; publication and sitemap inclusion do not guarantee immediate indexing.
