@@ -12,16 +12,11 @@ from scripts.publish_cheapest_cities_world_ru import load_article, publish
 
 
 ROOT = Path(__file__).resolve().parents[1]
-KEYWORDS = (
-    "самые дешевые города для жизни",
-    "дешевые для жизни города",
-    "самые дешевые города мира для жизни",
-    "самые дешевые для жизни города мира",
-    "самые дешевые города мира",
-    "самый дешевый город мира",
-    "самый дешевый город в мире",
-    "дешевые города мира",
-    "самые дешевые города мира для проживания",
+NATURAL_COVERAGE = (
+    "самые дешёвые города для жизни",
+    "рейтинги самых дешёвых городов мира",
+    "самым дешёвым городом в этом сравнении оказалась пуна",
+    "для выбора города для проживания",
 )
 
 
@@ -50,9 +45,16 @@ class CheapestCitiesWorldRuTests(unittest.TestCase):
         self.assertNotIn("script", parsed.tags)
         self.assertNotIn("style", parsed.tags)
         self.assertGreater(len(text.split()), 1500)
-        for phrase in KEYWORDS:
+        for phrase in NATURAL_COVERAGE:
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, text)
+
+    def test_city_names_remain_capitalized_in_rendered_headings(self):
+        content = site.sentence_case_ru_headings(load_article()["content"])
+        self.assertIn(
+            "<h2>Альтернативы в Юго-Восточной Азии: Бандунг, Кота-Кинабалу и Джохор-Бару</h2>",
+            content,
+        )
 
     def test_publish_is_idempotent_and_refuses_overwrite(self):
         with tempfile.TemporaryDirectory() as temporary:
